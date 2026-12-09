@@ -1,0 +1,126 @@
+{
+  "mechanisms": [
+    {
+      "id": "contribution-based-singaling",
+      "name": "基于贡献证明的内部货币化信号甄别与转化平台",
+      "description": "在不完全信息环境下设计博弈规则：通过分离均衡区分代理人类型，让理想型自愿创造增量产出换取内部货币（培训额度），实现招聘从成本中心到价值创造平台的转型，并保持动态预算平衡。",
+      "players": [
+        {
+          "id": "candidate",
+          "name": "候选人",
+          "role": "代理人——求职候选人，类型（理想型/白嫖型/短期型）为私人信息"
+        },
+        {
+          "id": "platform",
+          "name": "平台方",
+          "role": "委托人——拥有培训资源所有权与最终录用权，机制设计者"
+        }
+      ],
+      "strategies": [
+        {
+          "id": "contract_a_contender",
+          "player_id": "candidate",
+          "name": "契约A·竞逐者",
+          "description": "高风险高潜在回报：承诺创造增量产出换取培训额度，兑换稀缺资源或最终面试门票——理想型的最优选择"
+        },
+        {
+          "id": "contract_b_explorer",
+          "player_id": "candidate",
+          "name": "契约B·探索者/付费者",
+          "description": "低风险直接回报：付费或低强度参与，直接获取结构化培训资源——白嫖型的最优选择"
+        },
+        {
+          "id": "pretend_effort",
+          "player_id": "candidate",
+          "name": "伪装努力",
+          "description": "在契约A中假装努力，但无法获得足够培训额度——白嫖型在契约A中的劣势策略"
+        },
+        {
+          "id": "quit",
+          "player_id": "candidate",
+          "name": "离开",
+          "description": "选择外部机会（保留效用），机制外的退出选项"
+        },
+        {
+          "id": "issue_training_credit",
+          "player_id": "platform",
+          "name": "发行内部货币",
+          "description": "培训额度：平台内唯一、不可交易的计价单位与支付媒介，解耦贡献与回报，创造灵活信号空间"
+        },
+        {
+          "id": "self_selection_menu",
+          "player_id": "platform",
+          "name": "自我选择菜单",
+          "description": "提供契约A（竞逐者）与契约B（探索者/付费者）两份核心契约，形成自我选择机制"
+        },
+        {
+          "id": "cross_subsidy",
+          "player_id": "platform",
+          "name": "交叉补贴",
+          "description": "契约B产生的直接收入补贴契约A参与者的筛选与培养成本——双边市场'付费方补贴被补贴方'结构"
+        }
+      ],
+      "rules": [
+        {
+          "id": "rule_signal_verifiable",
+          "name": "信号与产出",
+          "description": "代理人必须通过创造被认可的、可验证的增量产出（外部市场订单、内部增效方案等）发出信号，并以此换取内部货币"
+        },
+        {
+          "id": "rule_incentive_compatibility",
+          "name": "激励相容约束",
+          "description": "理想型：选择契约A并努力创造的效用大于选择契约B或偷懒；白嫖型：选择契约B（付费获取）或离开的效用大于在契约A中伪装努力"
+        },
+        {
+          "id": "rule_participation",
+          "name": "参与约束",
+          "description": "所有类型代理人在机制中获得的效用不低于其外部选择（如其他公司机会）的保留效用"
+        },
+        {
+          "id": "rule_info_rent_min",
+          "name": "信息租金最小化",
+          "description": "信号（增量产出）成本足够高昂，低类型代理人无法模仿高类型行为，无法攫取稀缺培训资源与录用机会的信息租金"
+        },
+        {
+          "id": "rule_budget_balance",
+          "name": "预算平衡与交叉补贴",
+          "description": "动态预算平衡：理想型创造的市场增量覆盖平台成本并创造利润，短期型追求信号过程中的合格产出同样转化为平台收益"
+        },
+        {
+          "id": "rule_separating_equilibrium",
+          "name": "分离贝叶斯纳什均衡",
+          "description": "不同类型候选人根据自身类型自发选择不同契约和努力水平，真实类型通过行为暴露"
+        }
+      ],
+      "objectives": [
+        {
+          "id": "obj_separating",
+          "name": "分离均衡",
+          "description": "有效区分理想型、白嫖型和短期型代理人"
+        },
+        {
+          "id": "obj_incentive_compatible",
+          "name": "激励相容",
+          "description": "让理想型代理人自愿选择高努力、创造增量，且这是他效用最大化的最优策略"
+        },
+        {
+          "id": "obj_budget_value_loop",
+          "name": "预算平衡与价值闭环",
+          "description": "实现平台方利益最大化，将招聘从成本转化为收益"
+        },
+        {
+          "id": "obj_reputation",
+          "name": "长期声誉保障",
+          "description": "在不损害任何类型代理人利益（均自愿参与并有所获）的前提下保障平台长期声誉，实现帕累托改进"
+        }
+      ],
+      "relations": [
+        {
+          "type": "parent",
+          "target_id": "talent-development",
+          "label": "人才培养机制（整合）"
+        }
+      ]
+    }
+  ]
+}

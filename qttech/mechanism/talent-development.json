@@ -1,0 +1,153 @@
+{
+  "mechanisms": [
+    {
+      "id": "talent-development",
+      "name": "人才培养机制",
+      "description": "整合信号甄别与人力资本投资的完整生命周期机制：契约准入甄别类型，资源投入培养人才，可验证成果作为统一信号与回报度量，实现从进入到兑现的人才培养闭环。",
+      "players": [
+        {
+          "id": "trainee",
+          "name": "培养对象",
+          "role": "代理人——候选人/学员，类型（理想型/白嫖型/短期型）为私人信息"
+        },
+        {
+          "id": "developer",
+          "name": "培养者",
+          "role": "委托人——企业/平台，投资方与机制设计者，拥有资源所有权与录用权"
+        },
+        {
+          "id": "partner",
+          "name": "合作方",
+          "role": "校方——组织支持与合规背书（教学实习、微专业体系）"
+        }
+      ],
+      "strategies": [
+        {
+          "id": "contract_a_contender",
+          "player_id": "trainee",
+          "name": "契约A·竞逐者",
+          "description": "高风险高回报：深度投入创造增量产出，换取培养资源与录用门票——甄别入口，理想型的最优选择"
+        },
+        {
+          "id": "contract_b_explorer",
+          "player_id": "trainee",
+          "name": "契约B·探索者/付费者",
+          "description": "低风险直接回报：付费或低强度参与，直接获取结构化培训资源——白嫖型的最优选择"
+        },
+        {
+          "id": "pretend_effort",
+          "player_id": "trainee",
+          "name": "伪装努力",
+          "description": "在契约A中假装努力，但无法交付可验证成果——低类型在契约A中的劣势策略"
+        },
+        {
+          "id": "withdraw",
+          "player_id": "trainee",
+          "name": "退出",
+          "description": "选择外部机会（保留效用），机制外的退出选项"
+        },
+        {
+          "id": "invest_resources",
+          "player_id": "developer",
+          "name": "资源投入",
+          "description": "投入培训额度、开源基座、实习席位等培养资源，构成投资规模"
+        },
+        {
+          "id": "menu_design",
+          "player_id": "developer",
+          "name": "契约菜单设计",
+          "description": "提供契约A/契约B自我选择菜单，形成甄别入口"
+        },
+        {
+          "id": "threshold_set",
+          "player_id": "developer",
+          "name": "分数线设定",
+          "description": "同一考核、分数线区隔：课堂标准（成长导向）与招聘标准（产出导向）"
+        },
+        {
+          "id": "certify_issue",
+          "player_id": "developer",
+          "name": "认证发放",
+          "description": "标准化推荐信/成果认证——无论是否通过考核，认可的工作成果均予背书（保底条款）"
+        },
+        {
+          "id": "stop_loss",
+          "player_id": "developer",
+          "name": "止损",
+          "description": "终止培养或不录用——投资观察期结束后的退出决策"
+        }
+      ],
+      "rules": [
+        {
+          "id": "rule_admission",
+          "name": "准入",
+          "description": "契约A/B自我选择，类型通过选择暴露——分离均衡的入口"
+        },
+        {
+          "id": "rule_cultivation",
+          "name": "培养",
+          "description": "培训额度等价兑换；交叉补贴——契约B的付费收入补贴契约A的筛选与培养成本"
+        },
+        {
+          "id": "rule_output",
+          "name": "产出",
+          "description": "可验证的增量成果（外部市场订单、内部增效方案等）——信号与回报度量的统一载体"
+        },
+        {
+          "id": "rule_realization",
+          "name": "兑现",
+          "description": "录用 / 标准化推荐信保底 / 止损（终止培养或不录用）"
+        },
+        {
+          "id": "rule_baseline",
+          "name": "底线",
+          "description": "不影响企业正常生产交付；同一考核、分数线区隔课堂与招聘标准"
+        },
+        {
+          "id": "rule_signal_cost",
+          "name": "信号成本",
+          "description": "增量产出的信号代价足够高昂，低类型无法模仿高类型——信息租金最小化"
+        }
+      ],
+      "objectives": [
+        {
+          "id": "obj_screen",
+          "name": "甄别人才",
+          "description": "分离均衡：有效区分理想型、白嫖型与短期型，识别值得培养的人"
+        },
+        {
+          "id": "obj_develop",
+          "name": "培养成才",
+          "description": "投资回报：培养对象产出真实成果，培养者获得人才信号、生产成果与声誉"
+        },
+        {
+          "id": "obj_guarantee",
+          "name": "参与约束",
+          "description": "各类型培养对象均有保底收益（推荐信认证、培训资源），收益不低于外部选择"
+        },
+        {
+          "id": "obj_balance",
+          "name": "预算平衡",
+          "description": "培养成本被覆盖：理想型产出覆盖成本并创造利润，交叉补贴维持动态平衡"
+        },
+        {
+          "id": "obj_reputation",
+          "name": "长期声誉",
+          "description": "开源公共品与认证公信力：跨企业可信的人才评估维度，保障机制长期可信"
+        }
+      ],
+      "relations": [
+        {
+          "type": "sub_mechanism",
+          "target_id": "contribution-based-singaling",
+          "label": "甄别子阶段"
+        },
+        {
+          "type": "sub_mechanism",
+          "target_id": "human-capital-investment",
+          "label": "培养子阶段"
+        }
+      ]
+    }
+  ]
+}
